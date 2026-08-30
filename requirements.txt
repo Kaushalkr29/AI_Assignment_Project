@@ -1,0 +1,7 @@
+pandas>=2.0
+tiktoken>=0.7
+transformers>=4.40
+torch>=2.0
+datasets>=2.19
+regex>=2024.0
+matplotlib>=3.8
